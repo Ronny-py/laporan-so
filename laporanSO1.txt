@@ -1,0 +1,114 @@
+;;;;;;;;;;;TOT TAGIHAN;TOP;OVER 3;RATA2 TERIMA/BULAN;RATA2 TERIMA/TRAN;RATA2 BELI/BULAN;SKIP;PARTIAL;ID TOKO;MAKS TERIMA/TRANS;BULAN -3;BULAN -2;BULAN -1;BULAN 0;;;
+
+BANDUNG;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+AMBON;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+MASOHI;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SORONG;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+MANOKWARI;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+JAYAPURA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+KALIMANTAN SELATAN;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+KALIMANTAN TENGAH;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+KALIMANTAN TIMUR;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+KALIMANTAN UTARA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+MERAUKE;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SUMBAWA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+TUAL;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SALES;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+JAWA TENGAH;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+LOMBOK;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+TIMIKA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+BOGOR;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+BALI;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+TIMOR;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+FLORES;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+JAWA BARAT;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+YOGYAKARTA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+BANGKA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+05 May 2026, ALING / MEGALIA MOTOR, SUNGAILIAT, RONNY, 1, SAK CAM DUS MAY 26;;;;;;;;;;;0;'(30);;13159;4112;13159;;;TK1424;;11292;6380;23828;0;BELUM TRANSFER;OR25488AJ;
+BELUM TERKIRIM;TOTAL PESANAN;SUDAH TERKIRIM;;;;;;;;;;;TOKO BARU;;41500;;;;
+50;50;0;C-1115;SAKURA;OIL FILTER;COROLLA DX,GL,KIJANG GRAND BENSIN 5K;24.700;;;237;550;760;CUKUP;;;;;;
+25;25;0;FC-1003;SAKURA;FUEL FILTER;(FC-1012) FUSO,PS 190 ATAS (LEBIH PANJANG) (LAMA NON EURO 4);36.000;MAGENTA;;2910;1000;12513;CUKUP;;;;;;
+
+
+SUMATERA UTARA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SUMATERA BARAT;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+ACEH;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SULAWESI TENGAH;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SUMATERA SELATAN;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+KOSONG;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+MALUKU UTARA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+JAWA TIMUR;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+KALIMANTAN BARAT;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+BELITUNG;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+SULAWESI TENGGARA;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+RIAU;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
